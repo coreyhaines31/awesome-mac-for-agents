@@ -18,6 +18,7 @@ Before installing anything, remember what macOS already ships with: `caffeinate`
 - [AI Usage and Spend](#ai-usage-and-spend)
 - [Agent and Process Monitoring](#agent-and-process-monitoring)
 - [Automation and Control](#automation-and-control)
+- [Sandboxes and Virtual Machines](#sandboxes-and-virtual-machines)
 - [Disclosure](#disclosure)
 
 ## Stay Awake
@@ -92,6 +93,14 @@ Before installing anything, remember what macOS already ships with: `caffeinate`
 - [Keyboard Maestro](https://www.keyboardmaestro.com) - Automates tasks with macros triggered by hotkeys, events, and scripts. Paid. Controls: AppleScript, URL scheme. Install: `brew install --cask keyboard-maestro`
 - [Raycast](https://www.raycast.com) - Launcher with extensions, script commands, and quick actions. Freemium. Controls: URL scheme. Install: `brew install --cask raycast`
 - [SwiftBar](https://swiftbar.app) - Builds menu bar items from scripts in any language. Open source. Controls: Shortcuts, URL scheme. Install: `brew install --cask swiftbar`
+
+## Sandboxes and Virtual Machines
+
+- [OrbStack](https://orbstack.dev) - Runs Docker containers and Linux machines on macOS. Freemium. Controls: CLI. Install: `brew install --cask orbstack`
+- [Parallels Desktop](https://www.parallels.com/products/desktop/) - Runs Windows, Linux, and macOS virtual machines on a Mac. Paid. Controls: CLI. Install: `brew install --cask parallels`
+- [UTM](https://mac.getutm.app) - Runs virtual machines on macOS with QEMU or Apple virtualization. Open source. Controls: Shortcuts, AppleScript, CLI. Install: `brew install --cask utm`
+- [VirtualBuddy](https://github.com/insidegui/VirtualBuddy) - Runs macOS virtual machines on Apple silicon. Open source. Install: `brew install --cask virtualbuddy`
+- [VMware Fusion](https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion) - Runs virtual machines on a Mac, with a vmrun command-line utility. Free. Controls: CLI.
 
 ## Disclosure
 
