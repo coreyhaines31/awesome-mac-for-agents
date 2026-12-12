@@ -16,6 +16,7 @@ Before installing anything, remember what macOS already ships with: `caffeinate`
 - [Battery and Thermals](#battery-and-thermals)
 - [Network](#network)
 - [AI Usage and Spend](#ai-usage-and-spend)
+- [Agent and Process Monitoring](#agent-and-process-monitoring)
 - [Disclosure](#disclosure)
 
 ## Stay Awake
@@ -70,6 +71,14 @@ Before installing anything, remember what macOS already ships with: `caffeinate`
 - [CodexBar](https://codex.bar) - Shows Codex and Claude Code usage limits and reset times in the menu bar. Open source. Controls: CLI. Install: `brew install --cask codexbar`
 - [Fuel Gauge](https://fuelgauge.app) - Forecasts when you will hit your Claude Code and Codex limits (by Corey). Source-available. Controls: CLI, MCP. Install: `brew install --cask coreyhaines31/tap/fuelgauge`
 - [Kill Cord](https://killcord.app) - Tracks API spend and enforces native spend caps from the menu bar (by Corey). Source-available. Install: `brew install --cask coreyhaines31/tap/killcord`
+
+## Agent and Process Monitoring
+
+- [Agent Sessions](https://jazzyalex.github.io/agent-sessions/) - Browses, searches, and resumes Codex, Claude Code, and other agent sessions. Open source. Install: `brew install --cask jazzyalex/agent-sessions/agent-sessions`
+- [cmux](https://cmux.com) - Ghostty-based terminal with vertical tabs and notifications for coding agents. Open source. Controls: CLI. Install: `brew install --cask cmux`
+- [Mac Monitor](https://github.com/Brandon7CC/mac-monitor) - Streams process, file, and network events from Endpoint Security. Open source. Controls: CLI. Install: `brew install --cask mac-monitor`
+- [ProcessSpy](https://process-spy.app) - Process monitor with command lines, environment variables, and finished-process history. Freemium. Install: `brew install --cask processspy`
+- [Sloth](https://sveinbjorn.org/sloth) - Lists open files, ports, and sockets for every running process. Open source. Install: `brew install --cask sloth`
 
 ## Disclosure
 
