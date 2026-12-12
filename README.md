@@ -13,6 +13,7 @@ Before installing anything, remember what macOS already ships with: `caffeinate`
 - [Stay Awake](#stay-awake)
 - [Disk and Storage](#disk-and-storage)
 - [Memory and CPU](#memory-and-cpu)
+- [Battery and Thermals](#battery-and-thermals)
 - [Disclosure](#disclosure)
 
 ## Stay Awake
@@ -42,6 +43,13 @@ Before installing anything, remember what macOS already ships with: `caffeinate`
 - [MenuMeters](https://github.com/yujitach/MenuMeters) - Menu bar meters for CPU, memory, disk, and network activity. Open source. Install: `brew install --cask menumeters`
 - [Spare](https://spareformac.com) - Shows CPU and memory use by app, project, and AI agent (by Corey). Open source. Controls: CLI, MCP. Apple silicon only. Install: `brew install --cask coreyhaines31/tap/spare`
 - [Stats](https://github.com/exelban/stats) - System monitor for the menu bar covering CPU, memory, disks, network, and sensors. Open source. Install: `brew install --cask stats`
+
+## Battery and Thermals
+
+- [AlDente](https://apphousekitchen.com) - Limits the maximum battery charge percentage to protect battery health. Freemium. Controls: Shortcuts. Install: `brew install --cask aldente`
+- [coconutBattery](https://www.coconut-flavour.com/coconutbattery/) - Shows battery health, capacity, and charge cycle information. Freemium. Install: `brew install --cask coconutbattery`
+- [Macs Fan Control](https://crystalidea.com/macs-fan-control) - Monitors temperatures and controls fan speeds on Apple computers. Freemium. Install: `brew install --cask macs-fan-control`
+- [TG Pro](https://www.tunabellysoftware.com/tgpro/) - Monitors temperatures and controls fans, with command-line options for deployment. Paid. Controls: CLI. Install: `brew install --cask tg-pro`
 
 ## Disclosure
 
