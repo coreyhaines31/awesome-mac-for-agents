@@ -12,6 +12,7 @@ Before installing anything, remember what macOS already ships with: `caffeinate`
 
 - [Stay Awake](#stay-awake)
 - [Disk and Storage](#disk-and-storage)
+- [Memory and CPU](#memory-and-cpu)
 - [Disclosure](#disclosure)
 
 ## Stay Awake
@@ -34,6 +35,13 @@ Before installing anything, remember what macOS already ships with: `caffeinate`
 - [OmniDiskSweeper](https://www.omnigroup.com/more) - Lists files by size so you can find and delete the largest. Free. Install: `brew install --cask omnidisksweeper`
 - [OnyX](https://www.titanium-software.fr/en/onyx.html) - Runs maintenance tasks, clears caches, and verifies the system file structure. Free. Install: `brew install --cask onyx`
 - [Pearcleaner](https://github.com/alienator88/Pearcleaner) - Uninstalls apps and removes leftover files, with deep link automation. Source-available. Controls: CLI, URL scheme. Install: `brew install --cask pearcleaner`
+
+## Memory and CPU
+
+- [iStat Menus](https://bjango.com/mac/istatmenus/) - Menu bar monitors for CPU, memory, disks, network, sensors, and battery. Paid. Install: `brew install --cask istat-menus`
+- [MenuMeters](https://github.com/yujitach/MenuMeters) - Menu bar meters for CPU, memory, disk, and network activity. Open source. Install: `brew install --cask menumeters`
+- [Spare](https://spareformac.com) - Shows CPU and memory use by app, project, and AI agent (by Corey). Open source. Controls: CLI, MCP. Apple silicon only. Install: `brew install --cask coreyhaines31/tap/spare`
+- [Stats](https://github.com/exelban/stats) - System monitor for the menu bar covering CPU, memory, disks, network, and sensors. Open source. Install: `brew install --cask stats`
 
 ## Disclosure
 
