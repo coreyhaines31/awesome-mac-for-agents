@@ -11,6 +11,7 @@ Before installing anything, remember what macOS already ships with: `caffeinate`
 ## Contents
 
 - [Stay Awake](#stay-awake)
+- [Disk and Storage](#disk-and-storage)
 - [Disclosure](#disclosure)
 
 ## Stay Awake
@@ -21,6 +22,18 @@ Before installing anything, remember what macOS already ships with: `caffeinate`
 - [KeepingYouAwake](https://keepingyouawake.app) - Menu bar wrapper around caffeinate that prevents sleep with one click. Open source. Install: `brew install --cask keepingyouawake`
 - [Lungo](https://sindresorhus.com/lungo) - Keeps your Mac awake from the menu bar, with timers. Paid. Controls: Shortcuts, URL scheme. Requires macOS 26 or later.
 - [Midnight Oil](https://midnightoil.app) - Keeps your Mac awake so AI agents, builds, and downloads can finish (by Corey). Source-available. Controls: CLI. Install: `brew install --cask coreyhaines31/tap/midnightoil`
+
+## Disk and Storage
+
+- [AppCleaner](https://freemacsoft.net/appcleaner/) - Uninstalls apps together with their leftover files. Free. Install: `brew install --cask appcleaner`
+- [CleanMyMac](https://macpaw.com/cleanmymac) - Removes junk files, caches, and unused apps to free disk space. Paid. Install: `brew install --cask cleanmymac`
+- [DaisyDisk](https://daisydiskapp.com) - Maps disk usage visually so you can find and delete large files. Paid. Install: `brew install --cask daisydisk`
+- [DevCleaner for Xcode](https://github.com/vashpan/xcode-dev-cleaner) - Reclaims storage used by Xcode caches, derived data, and device symbols. Open source. Install: `brew install --cask devcleaner`
+- [DiskForecast](https://diskforecast.com) - Forecasts when your disk fills up and reclaims space safely (by Corey). Source-available. Controls: CLI, MCP. Install: `brew install --cask coreyhaines31/tap/diskforecast`
+- [GrandPerspective](https://grandperspectiv.sourceforge.net) - Shows disk usage as nested rectangles to reveal large files. Open source. Install: `brew install --cask grandperspective`
+- [OmniDiskSweeper](https://www.omnigroup.com/more) - Lists files by size so you can find and delete the largest. Free. Install: `brew install --cask omnidisksweeper`
+- [OnyX](https://www.titanium-software.fr/en/onyx.html) - Runs maintenance tasks, clears caches, and verifies the system file structure. Free. Install: `brew install --cask onyx`
+- [Pearcleaner](https://github.com/alienator88/Pearcleaner) - Uninstalls apps and removes leftover files, with deep link automation. Source-available. Controls: CLI, URL scheme. Install: `brew install --cask pearcleaner`
 
 ## Disclosure
 
