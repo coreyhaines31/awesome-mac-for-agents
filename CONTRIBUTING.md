@@ -31,14 +31,14 @@ Add a `Controls:` line only for surfaces the maker documents or ships in source.
 
 ### Install line
 
-When an official Homebrew cask exists, add `Install: \`brew install --cask <name>\``. Verify the name at `https://formulae.brew.sh/api/cask/<name>.json`, or use the maker's own tap in the form `<user>/<tap>/<name>`. If no cask exists, leave the install line out.
+When an official Homebrew cask exists, end the entry with "Install:" followed by the command in code formatting, such as `brew install --cask stats`. Verify the name at `https://formulae.brew.sh/api/cask/<name>.json`, or use the maker's own tap in the form `<user>/<tap>/<name>`. If no cask exists, leave the install line out.
 
 ## Entry format
 
 Each entry is one line:
 
 ```md
-- [App Name](https://canonical-url) - One-line neutral description. Open source. Controls: CLI, MCP. Install: \`brew install --cask app-name\`
+- [App Name](https://canonical-url) - One-line neutral description. Open source. Controls: CLI, MCP. Install: `brew install --cask app-name`
 ```
 
 The description must:
