@@ -38,7 +38,7 @@ When an official Homebrew cask exists, end the entry with "Install:" followed by
 Each entry is one line:
 
 ```md
-- [App Name](https://canonical-url) - One-line neutral description. Open source. Controls: CLI, MCP. Install: `brew install --cask app-name`
+- [App Name](https://canonical-url) - One-line neutral description. Open source. Controls: CLI, MCP. Install: `brew install --cask app-name`.
 ```
 
 The description must:
