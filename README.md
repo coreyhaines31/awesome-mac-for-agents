@@ -17,6 +17,7 @@ Before installing anything, remember what macOS already ships with: `caffeinate`
 - [Network](#network)
 - [AI Usage and Spend](#ai-usage-and-spend)
 - [Agent and Process Monitoring](#agent-and-process-monitoring)
+- [Automation and Control](#automation-and-control)
 - [Disclosure](#disclosure)
 
 ## Stay Awake
@@ -79,6 +80,18 @@ Before installing anything, remember what macOS already ships with: `caffeinate`
 - [Mac Monitor](https://github.com/Brandon7CC/mac-monitor) - Streams process, file, and network events from Endpoint Security. Open source. Controls: CLI. Install: `brew install --cask mac-monitor`
 - [ProcessSpy](https://process-spy.app) - Process monitor with command lines, environment variables, and finished-process history. Freemium. Install: `brew install --cask processspy`
 - [Sloth](https://sveinbjorn.org/sloth) - Lists open files, ports, and sockets for every running process. Open source. Install: `brew install --cask sloth`
+
+## Automation and Control
+
+- [BetterDisplay](https://github.com/waydabber/BetterDisplay) - Manages displays and creates virtual screens, including on headless Macs. Freemium. Controls: CLI, Shortcuts. Install: `brew install --cask betterdisplay`
+- [BetterTouchTool](https://folivora.ai) - Customizes input devices and chains actions to automate your Mac. Paid. Controls: AppleScript, URL scheme, CLI. Install: `brew install --cask bettertouchtool`
+- [Ghostty](https://ghostty.org) - Fast terminal emulator with a native macOS interface. Open source. Controls: AppleScript. Install: `brew install --cask ghostty`
+- [Hammerspoon](https://www.hammerspoon.org) - Automates macOS with Lua scripts. Open source. Controls: CLI, URL scheme. Install: `brew install --cask hammerspoon`
+- [iTerm2](https://iterm2.com) - Terminal emulator with split panes, search, and a Python scripting API. Open source. Controls: AppleScript, URL scheme. Install: `brew install --cask iterm2`
+- [Karabiner-Elements](https://karabiner-elements.pqrs.org) - Remaps keyboard keys and mouse buttons, configured with JSON rules. Open source. Controls: CLI. Install: `brew install --cask karabiner-elements`
+- [Keyboard Maestro](https://www.keyboardmaestro.com) - Automates tasks with macros triggered by hotkeys, events, and scripts. Paid. Controls: AppleScript, URL scheme. Install: `brew install --cask keyboard-maestro`
+- [Raycast](https://www.raycast.com) - Launcher with extensions, script commands, and quick actions. Freemium. Controls: URL scheme. Install: `brew install --cask raycast`
+- [SwiftBar](https://swiftbar.app) - Builds menu bar items from scripts in any language. Open source. Controls: Shortcuts, URL scheme. Install: `brew install --cask swiftbar`
 
 ## Disclosure
 
