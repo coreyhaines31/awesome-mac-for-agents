@@ -14,6 +14,7 @@ Before installing anything, remember what macOS already ships with: `caffeinate`
 - [Disk and Storage](#disk-and-storage)
 - [Memory and CPU](#memory-and-cpu)
 - [Battery and Thermals](#battery-and-thermals)
+- [Network](#network)
 - [Disclosure](#disclosure)
 
 ## Stay Awake
@@ -50,6 +51,16 @@ Before installing anything, remember what macOS already ships with: `caffeinate`
 - [coconutBattery](https://www.coconut-flavour.com/coconutbattery/) - Shows battery health, capacity, and charge cycle information. Freemium. Install: `brew install --cask coconutbattery`
 - [Macs Fan Control](https://crystalidea.com/macs-fan-control) - Monitors temperatures and controls fan speeds on Apple computers. Freemium. Install: `brew install --cask macs-fan-control`
 - [TG Pro](https://www.tunabellysoftware.com/tgpro/) - Monitors temperatures and controls fans, with command-line options for deployment. Paid. Controls: CLI. Install: `brew install --cask tg-pro`
+
+## Network
+
+- [Little Snitch](https://www.obdev.at/products/littlesnitch/index.html) - Application firewall that shows and controls outgoing connections. Paid. Controls: CLI. Install: `brew install --cask little-snitch`
+- [LuLu](https://objective-see.org/products/lulu.html) - Firewall that blocks unknown outgoing connections. Open source. Install: `brew install --cask lulu`
+- [Proxyman](https://proxyman.com) - Captures and inspects HTTP and HTTPS traffic through a debugging proxy. Freemium. Controls: CLI, MCP. Install: `brew install --cask proxyman`
+- [Radio Silence](https://radiosilenceapp.com) - Network monitor and firewall that blocks apps from connecting. Paid. Install: `brew install --cask radio-silence`
+- [Tailscale](https://tailscale.com) - Connects your devices over a private WireGuard-based mesh network. Freemium. Controls: CLI. Install: `brew install --cask tailscale-app`
+- [WiFi Explorer](https://www.intuitibits.com/products/wifi-explorer/) - Scans, monitors, and troubleshoots nearby Wi-Fi networks. Paid. Install: `brew install --cask wifi-explorer`
+- [WiFi or ISP](https://wifiorisp.com) - Tells you whether slow internet is your Wi-Fi or your ISP (by Corey). Source-available. Controls: CLI, MCP. Install: `brew install --cask coreyhaines31/tap/wifiorisp`
 
 ## Disclosure
 
