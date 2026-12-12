@@ -15,6 +15,7 @@ Before installing anything, remember what macOS already ships with: `caffeinate`
 - [Memory and CPU](#memory-and-cpu)
 - [Battery and Thermals](#battery-and-thermals)
 - [Network](#network)
+- [AI Usage and Spend](#ai-usage-and-spend)
 - [Disclosure](#disclosure)
 
 ## Stay Awake
@@ -61,6 +62,14 @@ Before installing anything, remember what macOS already ships with: `caffeinate`
 - [Tailscale](https://tailscale.com) - Connects your devices over a private WireGuard-based mesh network. Freemium. Controls: CLI. Install: `brew install --cask tailscale-app`
 - [WiFi Explorer](https://www.intuitibits.com/products/wifi-explorer/) - Scans, monitors, and troubleshoots nearby Wi-Fi networks. Paid. Install: `brew install --cask wifi-explorer`
 - [WiFi or ISP](https://wifiorisp.com) - Tells you whether slow internet is your Wi-Fi or your ISP (by Corey). Source-available. Controls: CLI, MCP. Install: `brew install --cask coreyhaines31/tap/wifiorisp`
+
+## AI Usage and Spend
+
+- [Claude Usage Tracker](https://claudetracker.com) - Shows Claude session and weekly limits and API spend in the menu bar. Open source. Install: `brew install --cask hamed-elfayome/claude-usage/claude-usage-tracker`
+- [ClaudeBar](https://claudebar.tddworks.com) - Monitors usage quotas for Claude Code, Codex, and other AI coding assistants. Open source. Controls: URL scheme. Install: `brew install --cask claudebar`
+- [CodexBar](https://codex.bar) - Shows Codex and Claude Code usage limits and reset times in the menu bar. Open source. Controls: CLI. Install: `brew install --cask codexbar`
+- [Fuel Gauge](https://fuelgauge.app) - Forecasts when you will hit your Claude Code and Codex limits (by Corey). Source-available. Controls: CLI, MCP. Install: `brew install --cask coreyhaines31/tap/fuelgauge`
+- [Kill Cord](https://killcord.app) - Tracks API spend and enforces native spend caps from the menu bar (by Corey). Source-available. Install: `brew install --cask coreyhaines31/tap/killcord`
 
 ## Disclosure
 
