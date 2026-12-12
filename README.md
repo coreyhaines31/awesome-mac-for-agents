@@ -10,7 +10,17 @@ Before installing anything, remember what macOS already ships with: `caffeinate`
 
 ## Contents
 
+- [Stay Awake](#stay-awake)
 - [Disclosure](#disclosure)
+
+## Stay Awake
+
+- [Amphetamine](https://apps.apple.com/us/app/amphetamine/id937984704) - Keeps your Mac awake with timed sessions and trigger-based rules. Free. Controls: AppleScript.
+- [Clamshell](https://clamshell.dev) - Keeps a MacBook awake with the lid closed and no external display. Paid. Controls: Shortcuts. Install: `brew install --cask clamshell`
+- [Keep Mac Awake](https://keepmacawake.com) - Runs timed awake sessions, with a watchdog that restores normal sleep. Paid. Controls: CLI. Requires Apple silicon and macOS 26 or later.
+- [KeepingYouAwake](https://keepingyouawake.app) - Menu bar wrapper around caffeinate that prevents sleep with one click. Open source. Install: `brew install --cask keepingyouawake`
+- [Lungo](https://sindresorhus.com/lungo) - Keeps your Mac awake from the menu bar, with timers. Paid. Controls: Shortcuts, URL scheme. Requires macOS 26 or later.
+- [Midnight Oil](https://midnightoil.app) - Keeps your Mac awake so AI agents, builds, and downloads can finish (by Corey). Source-available. Controls: CLI. Install: `brew install --cask coreyhaines31/tap/midnightoil`
 
 ## Disclosure
 
