@@ -77,6 +77,7 @@ Before installing anything, remember what macOS already ships with: `caffeinate`
 ## Agent and Process Monitoring
 
 - [Agent Sessions](https://jazzyalex.github.io/agent-sessions/) - Browses, searches, and resumes Codex, Claude Code, and other agent sessions. Open source. Install: `brew install --cask jazzyalex/agent-sessions/agent-sessions`.
+- [Clearpane](https://getclearpane.app/) - Explains every running process and answers "Safe to quit?" for each one. Freemium. Controls: CLI, MCP. Install: `brew install --cask telman03/tap/clearpane`.
 - [cmux](https://cmux.com) - Ghostty-based terminal with vertical tabs and notifications for coding agents. Open source. Controls: CLI. Install: `brew install --cask cmux`.
 - [Mac Monitor](https://github.com/Brandon7CC/mac-monitor) - Streams process, file, and network events from Endpoint Security. Open source. Controls: CLI. Install: `brew install --cask mac-monitor`.
 - [ProcessSpy](https://process-spy.app) - Process monitor with command lines, environment variables, and finished-process history. Freemium. Install: `brew install --cask processspy`.
