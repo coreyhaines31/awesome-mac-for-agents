@@ -44,6 +44,7 @@ Before installing anything, remember what macOS already ships with: `caffeinate`
 
 ## Memory and CPU
 
+- [Aide](https://aide.tinyapps.space) - Shows apps over your CPU or memory limit and groups AI agent load. Paid.
 - [iStat Menus](https://bjango.com/mac/istatmenus/) - Menu bar monitors for CPU, memory, disks, network, sensors, and battery. Paid. Install: `brew install --cask istat-menus`.
 - [MenuMeters](https://github.com/yujitach/MenuMeters) - Menu bar meters for CPU, memory, disk, and network activity. Open source. Install: `brew install --cask menumeters`.
 - [Spare](https://spareformac.com) - Shows CPU and memory use by app, project, and AI agent (by Corey). Open source. Controls: CLI, MCP. Apple silicon only. Install: `brew install --cask coreyhaines31/tap/spare`.
